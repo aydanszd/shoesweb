@@ -1,0 +1,31 @@
+{
+  "kind": "collectionType",
+  "collectionName": "product_hos",
+  "info": {
+    "singularName": "product-ho",
+    "pluralName": "product-hos",
+    "displayName": "ProductHomes"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "price": {
+      "type": "biginteger"
+    },
+    "img": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}
